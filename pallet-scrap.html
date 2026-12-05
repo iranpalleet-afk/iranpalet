@@ -17,6 +17,8 @@ table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}td,th{bor
 .content{margin-inline:auto}.content h2{letter-spacing:-.35px}.content a:focus-visible,.nav a:focus-visible{outline:3px solid #d7aa59;outline-offset:3px}.cta{box-shadow:0 18px 42px #102d251c}.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}.related{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.related a{background:#f2f3ef;border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:13px;color:var(--green);font-weight:700}
 footer{background:#0b211b;color:#dce6df;padding:23px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:600px){.hero{padding:40px 0}.nav{height:64px}.content h2{font-size:21px}td,th{padding:8px;font-size:12px}}
+
+.type-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:18px 0}.type-card{background:#f8f7f2;border:1px solid var(--line);border-radius:13px;padding:15px}.type-card h3{margin:0 0 5px}.type-card p{margin:0}.steps{padding-right:22px}.steps li{padding:5px 0}.scrap-form-section{background:#f8f7f2;border:1px solid var(--line);border-radius:17px;padding:22px;margin-top:30px}.scrap-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.scrap-form label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:700;color:var(--forest)}.scrap-form input,.scrap-form select,.scrap-form textarea{font:inherit;font-size:14px;padding:11px;border:1px solid #d9ddd5;border-radius:9px;background:#fff;color:var(--ink);width:100%}.scrap-form textarea{resize:vertical}.scrap-form label:nth-last-of-type(1){grid-column:1/-1}.scrap-form button{border:0;cursor:pointer;font:inherit;grid-column:1/-1}.form-hint{font-size:12px!important;color:var(--muted)!important}.faq-list details{border-bottom:1px solid var(--line);padding:13px 2px}.faq-list summary{font-weight:800;color:var(--green);cursor:pointer}.faq-list details p{margin:8px 0 0}@media(max-width:620px){.type-grid,.scrap-form{grid-template-columns:1fr}.scrap-form label:nth-last-of-type(1){grid-column:auto}}
 </style></head><body>
 <header><div class="wrap nav"><a class="brand" href="index.html">▤ <b>ایران</b> پالت</a><a href="products.html" style="font-size:13px;font-weight:700;color:#1d4939">همه محصولات</a><a href="tel:09385350359">تماس ۰۹۳۸۵۳۵۰۳۵۹</a></div></header>
 <section class="hero"><div class="wrap"><div class="crumb"><a href="index.html">صفحه اصلی</a> ← راهنمای ایران پالت</div><h1>خریدار ضایعات پالت چوبی در تهران</h1><p>راهنمای فروش ضایعات پالت، پالت شکسته و چوب پالتی؛ اطلاعات لازم برای هماهنگی خرید در تهران و جاده شهریار.</p></div></section>
@@ -25,8 +27,70 @@ footer{background:#0b211b;color:#dce6df;padding:23px 0;font-size:12px}.foot{disp
 <h2>برای اعلام ضایعات چه اطلاعاتی آماده کنیم؟</h2><ul><li>تعداد تقریبی پالت یا حجم ضایعات</li><li>عکس کلی از بار و چند عکس نزدیک از قطعات</li><li>محل دقیق بارگیری در تهران یا حومه</li><li>امکان دسترسی خودرو و شرایط بارگیری</li><li>تفکیک پالت کامل، شکسته و چوب جداشده در صورت امکان</li></ul>
 <h2>آیا همه پالت‌های شکسته قابل خرید هستند؟</h2><p>خیر؛ ارزش هر بار به میزان چوب قابل استفاده، هزینه جداسازی و تعمیر، حجم و مسافت حمل بستگی دارد. برای همین بهتر است قبل از جابه‌جایی، عکس و اطلاعات بار را ارسال یا تلفنی اعلام کنید تا امکان بررسی مشخص شود.</p>
 <section class="decision-guide"><h2>چطور ضایعات پالت را برای بررسی آماده کنیم؟</h2><p>اگر امکان دارد پالت‌های کامل، قطعات چوب جداشده و ضایعات بسیار خرد یا آلوده را از هم جدا کنید. این کار کمک می‌کند مقدار چوب قابل استفاده و هزینه بارگیری بهتر ارزیابی شود.</p><p>در پیام خود تعداد تقریبی یا حجم بار، چند عکس روشن از کل بار، نشانی محدوده بارگیری و امکان ورود خودرو را بنویسید. پیش از توافق درباره قیمت و حمل، بار را جابه‌جا نکنید؛ ابتدا شرایط خرید و جمع‌آوری را هماهنگ کنید.</p></section>
-<div class="cta"><h2>برای خرید یا فروش پالت مشاوره می‌خواهید؟</h2><p>نوع پالت، ابعاد و تعداد مورد نیازتان را بگویید تا درباره موجودی و شرایط سفارش هماهنگ کنیم.</p><a class="btn" href="tel:09385350359">تماس با ایران پالت</a> <a class="btn" href="https://wa.me/989385350359">پیام در واتساپ</a></div>
+
+<section class="scrap-types">
+<h2>چه نوع ضایعات پالت را برای خرید بررسی می‌کنیم؟</h2>
+<div class="type-grid">
+<div class="type-card"><h3>پالت چوبی شکسته</h3><p>پالت‌هایی که یک یا چند تخته، پایه یا اتصال آن‌ها آسیب دیده و نیاز به تعمیر دارند.</p></div>
+<div class="type-card"><h3>پالت غیرقابل استفاده</h3><p>پالت‌های فرسوده یا ناقص که ممکن است قطعات سالم آن‌ها برای تعمیر و بازیافت کاربرد داشته باشد.</p></div>
+<div class="type-card"><h3>چوب و تخته پالتی</h3><p>تخته، پایه و قطعات چوبی جداشده از پالت؛ بهتر است تا حد امکان دسته‌بندی و مرتب شوند.</p></div>
+<div class="type-card"><h3>بار ترکیبی ضایعات</h3><p>بارهایی شامل پالت کامل، شکسته و قطعات چوبی؛ مقدار هر گروه را جداگانه اعلام کنید.</p></div>
+</div></section>
+<section>
+<h2>چه عواملی روی قیمت ضایعات پالت اثر می‌گذارند؟</h2>
+<p>قیمت ضایعات پالت یک نرخ ثابت برای همه بارها نیست. جنس و ضخامت چوب، میزان سالم‌بودن قطعات، رطوبت یا آلودگی، حجم بار، امکان تفکیک، هزینه بارگیری و فاصله محل بارگیری در ارزیابی اثر دارند.</p>
+<ul><li><strong>چوب سالم و قابل استفاده:</strong> معمولاً از قطعات خرد و پوسیده ارزش بیشتری دارد.</li><li><strong>تفکیک بار:</strong> جداکردن پالت کامل از تخته و ضایعات ریز، بررسی را دقیق‌تر می‌کند.</li><li><strong>حجم و دسترسی:</strong> تعداد، محل بار و امکان ورود خودرو باید پیش از توافق مشخص شود.</li></ul>
+<div class="note">برای اعلام قیمت دقیق، ابتدا عکس و مشخصات بار بررسی می‌شود. مبلغ نهایی و مسئولیت بارگیری و حمل باید پیش از معامله با توافق طرفین روشن شود.</div>
+</section>
+<section>
+<h2>مراحل فروش ضایعات پالت به ایران پالت</h2>
+<ol class="steps"><li><strong>عکس بفرستید:</strong> یک عکس از کل بار و چند عکس نزدیک از کیفیت چوب تهیه کنید.</li><li><strong>مشخصات را اعلام کنید:</strong> تعداد تقریبی، نوع ضایعات و شهر یا محدوده بارگیری را بنویسید.</li><li><strong>بررسی و هماهنگی:</strong> امکان خرید، قیمت پیشنهادی و شرایط حمل بررسی و هماهنگ می‌شود.</li><li><strong>توافق نهایی:</strong> پس از توافق بر سر مبلغ، بارگیری و تسویه انجام می‌شود.</li></ol>
+</section>
+<section class="scrap-form-section" id="scrap-inquiry">
+<h2>فرم استعلام فروش ضایعات پالت</h2>
+<p>اطلاعات زیر را وارد کنید تا متن آماده سفارش در واتساپ باز شود. ارسال فرم به معنی قطعی‌شدن خرید نیست؛ ابتدا مشخصات بار بررسی می‌شود.</p>
+<form id="scrapForm" class="scrap-form">
+<label>نام یا نام مجموعه<input name="name" autocomplete="name" placeholder="مثلاً انبار یا شرکت شما" required></label>
+<label>شماره تماس<input name="phone" type="tel" inputmode="tel" placeholder="شماره تماس شما" required></label>
+<label>شهر و محدوده بارگیری<input name="city" placeholder="مثلاً تهران، جاده شهریار" required></label>
+<label>نوع ضایعات<select name="kind" required><option value="">انتخاب کنید</option><option>پالت چوبی شکسته</option><option>پالت فرسوده و غیرقابل استفاده</option><option>تخته و چوب جداشده</option><option>بار ترکیبی ضایعات</option></select></label>
+<label>تعداد یا حجم تقریبی<input name="amount" placeholder="مثلاً حدود ۱۰۰ عدد یا یک وانت"></label>
+<label>توضیحات تکمیلی<textarea name="details" rows="3" placeholder="وضعیت بار، امکان بارگیری و زمان مناسب تماس"></textarea></label>
+<button class="btn" type="submit">ارسال استعلام در واتساپ</button>
+</form>
+<p class="form-hint">برای ارزیابی بهتر، پس از بازشدن واتساپ می‌توانید عکس بار را نیز به پیام پیوست کنید.</p>
+</section>
+<section>
+<h2>سؤالات متداول خرید ضایعات پالت</h2>
+<div class="faq-list">
+<details><summary>آیا پالت کاملاً شکسته هم خریدار دارد؟</summary><p>ممکن است قطعات سالم آن ارزش استفاده مجدد داشته باشند. عکس و وضعیت بار باید بررسی شود.</p></details>
+<details><summary>تخته‌های جداشده از پالت را هم می‌توانم بفروشم؟</summary><p>بله، نوع چوب، اندازه قطعات، سلامت و حجم آن‌ها برای بررسی اعلام شود.</p></details>
+<details><summary>برای استعلام قیمت چه چیزی بفرستم؟</summary><p>عکس کلی و نزدیک، تعداد یا حجم تقریبی، نوع ضایعات و محدوده بارگیری را ارسال کنید.</p></details>
+<details><summary>قیمت ضایعات بر اساس تعداد پالت محاسبه می‌شود؟</summary><p>بسته به نوع بار ممکن است تعداد، وزن یا حجم مبنای ارزیابی باشد؛ روش محاسبه هنگام بررسی مشخص می‌شود.</p></details>
+<details><summary>آیا بارگیری و حمل هم انجام می‌شود؟</summary><p>این موضوع به حجم بار، محل و دسترسی خودرو بستگی دارد و باید پیش از معامله هماهنگ شود.</p></details>
+<details><summary>از شهرستان هم می‌توانم ضایعات معرفی کنم؟</summary><p>بله، مشخصات و محل بار را ارسال کنید تا امکان همکاری و شرایط حمل بررسی شود؛ خرید یا جمع‌آوری در هر شهر تضمین‌شده نیست.</p></details>
+<details><summary>پالت خیس یا رنگ‌شده هم قابل بررسی است؟</summary><p>بله، اما رطوبت، رنگ، آلودگی و وضعیت چوب می‌تواند روی امکان خرید و ارزش بار اثر بگذارد.</p></details>
+<details><summary>قبل از ارسال بار باید آن را جابه‌جا کنم؟</summary><p>خیر، ابتدا عکس و مشخصات را بفرستید و پس از توافق درباره قیمت و حمل اقدام کنید.</p></details>
+</div>
+</section>
+
+<div class="cta"><h2>برای فروش ضایعات پالت استعلام بگیرید</h2><p>عکس بار، تعداد تقریبی و محل بارگیری را بفرستید تا امکان خرید و شرایط همکاری بررسی شود.</p><a class="btn" href="tel:09385350359">تماس با ایران پالت</a> <a class="btn" href="https://wa.me/989385350359">پیام در واتساپ</a></div>
 <div class="related"><a href="products.html">همه محصولات</a><a href="pallet-new.html">پالت نو</a><a href="pallet-used.html">پالت دست دوم</a><a href="pallet-scrap.html">ضایعات پالت</a><a href="pallet-sizes.html">ابعاد پالت</a><a href="pallet-price.html">راهنمای قیمت</a><a href="buying-guide.html">راهنمای خرید</a><a href="faq.html">سوالات متداول</a></div>
 </article></div></main>
 <footer><div class="wrap foot"><strong>ایران پالت</strong><span>تهران، جاده شهریار</span><span>۰۹۳۸۵۳۵۰۳۵۹</span><a href="index.html">صفحه اصلی</a></div></footer><script src="faq-enhancer.js" defer></script>
+<script>
+document.getElementById('scrapForm')?.addEventListener('submit',function(e){
+ e.preventDefault();
+ const d=new FormData(this);
+ const msg=['سلام، برای فروش ضایعات پالت درخواست بررسی دارم:',
+ 'نام/مجموعه: '+d.get('name'),
+ 'شماره تماس: '+d.get('phone'),
+ 'محل بارگیری: '+d.get('city'),
+ 'نوع ضایعات: '+d.get('kind'),
+ 'تعداد/حجم تقریبی: '+(d.get('amount')||'اعلام نشده'),
+ 'توضیحات: '+(d.get('details')||'ندارد'),
+ 'لطفاً امکان خرید و شرایط بارگیری را بررسی بفرمایید.'].join('\n');
+ window.open('https://wa.me/989385350359?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+</script>
 </body></html>
